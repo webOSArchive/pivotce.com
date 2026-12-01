@@ -7,9 +7,7 @@ categories:
   - News
 tags:
   - news, apps, round-up, updates
-summary: |-
-  These are the webOS apps which were uploaded to the App Catalog in the
-  month of November 2026.
+summary: Here's the new, repaired, restored and ported apps in the webOS App Museum in the month of November 2026. Plus, the top 10 downloaded apps from the community!
 featured_image: /uploads/hero.png
 slug: ''
 archived: false
