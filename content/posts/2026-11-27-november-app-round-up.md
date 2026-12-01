@@ -10,7 +10,7 @@ tags:
 summary: |-
   These are the webOS apps which were uploaded to the App Catalog in the
   month of November 2026.
-featured_image: /uploads/HP-Palm-Touchpad-2112129828.png
+featured_image: /uploads/hero.png
 slug: ''
 archived: false
 source_url: ''
@@ -55,6 +55,8 @@ Mostly because developers never updated them after webOS 2.x or 3.0.5 was releas
 [webOS Community Account Manager](https://appcatalog.webosarchive.org/app/webOSCommunityAccountManager)
 
 - added support for webOS 3.2.0 and Lunacy
+
+[Quran Reader](https://appcatalog.webosarchive.org/app/QuranReader) - Media card and Surah names added
 
 ##### These apps were recovered from the old pivotCE Preware feed and are now available:
 
