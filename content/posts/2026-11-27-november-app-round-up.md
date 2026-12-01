@@ -1,6 +1,6 @@
 ---
 title: November App Round-up
-date: 2026-11-27T12:55:00Z
+date: 2026-12-01T14:02:00Z
 author: Alan Morford
 author_slug: ''
 categories:
