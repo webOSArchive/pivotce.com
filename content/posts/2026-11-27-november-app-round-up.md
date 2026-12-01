@@ -83,14 +83,23 @@ Mostly because developers never updated them after webOS 2.x or 3.0.5 was releas
 ##### Top Downloaded Apps in the Stats:
 
 [OTA Ready](https://appcatalog.webosarchive.org/app/OTAReady) - 71 downloads
+
 [MeTube](https://appcatalog.webosarchive.org/app/MeTube) - 68 downloads
+
 [VLC Player](https://appcatalog.webosarchive.org/app/VLCPlayer) - 56 downloads
+
 [Maps](https://appcatalog.webosarchive.org/app/Maps) - 56 downloads
+
 [Topaz Explorer](https://appcatalog.webosarchive.org/app/TopazExplorer) - 50 downloads
+
 [webOS SimpleChat](https://appcatalog.webosarchive.org/app/webOSSimpleChat) - 50 downloads
+
 [Fruit Ninja](https://appcatalog.webosarchive.org/app/FruitNinja) - 49 downloads
+
 [webOS Community Account Manager](https://appcatalog.webosarchive.org/app/webOSCommunityAccountManager) - 43 downloads
+
 [Plants vs Zombies](https://appcatalog.webosarchive.org/app/PlantsvsZombies) - 38 downloads
+
 [AccuWeather for HP TouchPad](https://appcatalog.webosarchive.org/app/AccuWeatherforHPTouchPad) - 32 downloads
 
 Stay tuned for what apps come next in December!
