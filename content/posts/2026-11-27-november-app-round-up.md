@@ -20,7 +20,7 @@ comment_page: ''
 featured_image_source: ''
 ---
 
-##### These apps were broken on later revisions of webOS:
+#### These apps were broken on later revisions of webOS:
 
 Mostly because developers never updated them after webOS 2.x or 3.0.5 was released.  They now work on all webOS revisions.
 
@@ -36,7 +36,7 @@ Mostly because developers never updated them after webOS 2.x or 3.0.5 was releas
 
 [Family Guy: Uncensored](https://appcatalog.webosarchive.org/app/FamilyGuy:Uncensored)
 
-##### These apps got new features and/or bug fixes:
+#### These apps got new features and/or bug fixes:
 
 [Wordsel](https://appcatalog.webosarchive.org/app/Wordsel) - added dark mode
 
@@ -58,7 +58,7 @@ Mostly because developers never updated them after webOS 2.x or 3.0.5 was releas
 
 [Quran Reader](https://appcatalog.webosarchive.org/app/QuranReader) - Media card and Surah names added
 
-##### These apps were recovered from the old pivotCE Preware feed and are now available:
+#### These apps were recovered from the old pivotCE Preware feed and are now available:
 
 [Ad Mob Manager](https://appcatalog.webosarchive.org/app/AdMobManager)
 
@@ -80,7 +80,7 @@ Mostly because developers never updated them after webOS 2.x or 3.0.5 was releas
 
 [Telegram](https://appcatalog.webosarchive.org/app/Telegram)
 
-##### Top Downloaded Apps in the Stats:
+#### Top Downloaded Apps in the Stats:
 
 [OTA Ready](https://appcatalog.webosarchive.org/app/OTAReady) - 71 downloads
 
