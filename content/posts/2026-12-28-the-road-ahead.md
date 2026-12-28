@@ -7,7 +7,7 @@ categories:
   - Editorial
 tags:
   - webOS
-summary: ''
+summary: "2026 is the year we saved webOS - so what's next? We maintain that legacy, and build the future like we always have: together!"
 featured_image: /uploads/roadahead.png
 slug: ''
 archived: false
@@ -48,6 +48,6 @@ If you choose to use AI tools, use them well: invest real time in understanding 
 
 If you choose to use Apple or Google's platform, don't just accept the easy path they offer. Don't agree to store all your files, photos, email and messages with a single provider. Find and use alternatives that keep you in control. A secondary phone running LuneOS is a great way to keep the digital dictators at bay! It takes more work to run your own Cloud, or host your own AI models, or send a Pull Request with a bug fix or feature idea to a smart phone OS project -- but these things are not wasted effort. Worst case, you learn new things and understand better how the technology works. Best case, you contribute to something great...
 
-webOS was something great. I'm glad its alive, and I'll be contributing to LuneOS as I have time. But I'm also going to be taking a bit of a break first. I am tired of the looming technology apocalypse. I'm tired of the breathless reporting about how AI is going to take over the world. I'm tired of the media telling me that I need to buy a new iPhone every year. I started this because I want to tinker with old tech and keep it useful to me -- because seeing something come back to life was a source of joy for me.
+webOS was something great. I'm glad its alive, and I'll be [contributing to LuneOS](https://github.com/webOS-ports) as I have time -- and I hope you will too. But I'm also going to be taking a bit of a break first. I am tired of the looming technology apocalypse. I'm tired of the breathless reporting about how AI is going to take over the world. I'm tired of the media telling me that I need to buy a new iPhone every year. I started this because I want to tinker with old tech and keep it useful to me -- because seeing something come back to life was a source of joy for me.
 
 For the next few months, I'm just going to bask in the joy of what we accomplished together. I've built all the tools we need for the platform and community to run itself for awhile. So for now, I'm just going to enjoy being a user... and maybe tinker with [another old platform](https://www.newtonarchive.org) a bit too...
