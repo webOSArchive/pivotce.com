@@ -28,6 +28,7 @@ featured_image_source: ''
 
 [Fling!!](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=7669) - adds support for the larger TouchPad screen making it playable.\
 
+All emulators from Robert Broglia - 
 [MSX.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10937), [SNES9x EX](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=8214), [NES.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=7562), [PCE.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=6411), [NGP.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10941), [MD.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=9845), [GBC.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=8734), [NEO.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000591), [2300.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000073), [GBC.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000894)
 
 - Fixed screen rotation on the TouchPad Go
@@ -43,9 +44,9 @@ Controls to Keyboard Controls (MSX Keys)
 
 [Sound Cloud Player](https://appcatalog.webosarchive.org/app/SoundCloudPlayer) - fixed fighting volume settings between the app and system. system volume is now the only volume option
 
-[Auction Mate Pro for eBay](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=3038) - Updated to preserve functionality due to ebay starting to deprecate old APIs
+[Auction Mate Pro for eBay](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=3038) - Updated to preserve functionality due to eBay starting to deprecate old APIs
 
-[Jellyfin](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005859) - lots of changes
+[Jellyfin](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005859) - lots of changes!
 
 [Papyrus eReader](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005822) - Two-page mode revived. Available in landscape orientations, enabled in Settings, Settings fits phone screens, swipe and tap fixes for Android, Bug fixes for two-page mode, Bug fixes for page and chapter breaks
 
@@ -57,7 +58,7 @@ Controls to Keyboard Controls (MSX Keys)
 
 [OTA Ready](https://appcatalog.webosarchive.org/app/OTAReady) - Fix bugs in calculating battery percentage for safe install.
 
-[Topaz Explorer](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005860) - lots of changes
+[Topaz Explorer](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005860) - lots of changes!
 
 [Cut the Rope HD](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005851) - allows for 180 degree rotation and fixed a graphic bug when leaving a level for the main menu
 
@@ -81,16 +82,16 @@ Controls to Keyboard Controls (MSX Keys)
 
 There were 3,717 downloads during the month. The top 10 apps were:
 
-| [YouTube](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005874) | 171 |
-| [OTA Ready](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005833) | 85 |
-| [Maps](https://appcatalog.webosarchive.org/admin/app-edit.php?id=10348) | 84 |
-| [VLC Player](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005816) | 80 |
-| [MeTube](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005774) | 77 |
-| [Topaz Explorer](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005860) | 75 |
-| [Fruit Ninja](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005853) | 71 |
-| [Cut The Rope HD](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005851) | 68 |
-| [webOS SimpleChat](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005777) | 60 |
-| [Plants vs Zombies](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005844) |  |
+[YouTube](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005874) 171
+[OTA Ready](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005833) 85
+[Maps](https://appcatalog.webosarchive.org/admin/app-edit.php?id=10348) 84
+[VLC Player](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005816) 80
+[MeTube](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005774) 77
+[Topaz Explorer](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005860) 75
+[Fruit Ninja](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005853) 71
+[Cut The Rope HD](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005851) 68
+[webOS SimpleChat](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005777) 60
+[Plants vs Zombies](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005844) 47
 
 Stay tuned for what apps come next in January!
 
