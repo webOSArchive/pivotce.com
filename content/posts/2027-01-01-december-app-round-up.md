@@ -26,7 +26,7 @@ featured_image_source: ''
 
 [Brothers In Arms Hour of Heroes](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1413) - added support for Pre 3 and Touchpad
 
-[Fling!!](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=7669) - adds support for the larger TouchPad screen making it playable.\
+[Fling!!](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=7669) - adds support for the larger TouchPad screen making it playable
 
 All emulators from Robert Broglia - 
 [MSX.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10937), [SNES9x EX](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=8214), [NES.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=7562), [PCE.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=6411), [NGP.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10941), [MD.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=9845), [GBC.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=8734), [NEO.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000591), [2300.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000073), [GBC.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000894)
@@ -40,15 +40,15 @@ Controls to Keyboard Controls (MSX Keys)
 
 #### These apps got new features and/or bug fixes
 
-[webOS Second Screen](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005838) - Mouse cursor updates at high rate, making it usable even on lossy connections. Download support for Windows and update for Mac on GitHub, Support both landscape orientations
+[webOS Second Screen](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005838) - Mouse cursor updates at high rate, making it usable even on lossy connections, Download support for Windows and update for Mac on GitHub, Support both landscape orientations
 
-[Sound Cloud Player](https://appcatalog.webosarchive.org/app/SoundCloudPlayer) - fixed fighting volume settings between the app and system. system volume is now the only volume option
+[Sound Cloud Player](https://appcatalog.webosarchive.org/app/SoundCloudPlayer) - fixed fighting volume settings between the app and system, system volume is now the only volume option
 
 [Auction Mate Pro for eBay](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=3038) - Updated to preserve functionality due to eBay starting to deprecate old APIs
 
 [Jellyfin](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005859) - lots of changes!
 
-[Papyrus eReader](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005822) - Two-page mode revived. Available in landscape orientations, enabled in Settings, Settings fits phone screens, swipe and tap fixes for Android, Bug fixes for two-page mode, Bug fixes for page and chapter breaks
+[Papyrus eReader](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005822) - Two-page mode revived, Available in landscape orientations, enabled in Settings, Settings fits phone screens, swipe and tap fixes for Android, Bug fixes for two-page mode, Bug fixes for page and chapter breaks
 
 [Box for TouchPad](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=9288) - fixed updater support for LuneOS, added Lunacy support, fixed a download "null" message and added Sort By button, changed sort button behavior to simple toggle, fixed truncated filenames in search for larger screens, restyled update popup, fixed truncated file names inside opened folders
 
