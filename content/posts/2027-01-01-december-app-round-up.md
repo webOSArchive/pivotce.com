@@ -29,7 +29,7 @@ featured_image_source: ''
 [Fling!!](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=7669) - adds support for the larger TouchPad screen making it playable
 
 All emulators from Robert Broglia - 
-[MSX.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10937), [SNES9x EX](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=8214), [NES.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=7562), [PCE.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=6411), [NGP.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10941), [MD.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=9845), [GBC.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=8734), [NEO.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000591), [2300.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000073), [GBC.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000894)
+[MSX.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10937), [SNES9x EX](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=8214), [NES.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=7562), [PCE.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=6411), [NGP.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10941), [MD.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=9845), [GBC.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=8734), [NEO.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000591), [2600.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000073), [GBC.emu](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1000894)
 
 - Fixed screen rotation on the TouchPad Go
 - Added USB/Bluetooth gamepad support in games and menus
@@ -82,16 +82,16 @@ Controls to Keyboard Controls (MSX Keys)
 
 There were 3,717 downloads during the month. The top 10 apps were:
 
-- [YouTube](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005874) 171
-- [OTA Ready](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005833) 85
-- [Maps](https://appcatalog.webosarchive.org/admin/app-edit.php?id=10348) 84
-- [VLC Player](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005816) 80
-- [MeTube](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005774) 77
-- [Topaz Explorer](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005860) 75
-- [Fruit Ninja](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005853) 71
-- [Cut The Rope HD](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005851) 68
-- [webOS SimpleChat](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005777) 60
-- [Plants vs Zombies](https://appcatalog.webosarchive.org/admin/app-edit.php?id=1005844) 47
+- [YouTube](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005874) 171
+- [OTA Ready](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005833) 85
+- [Maps](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=10348) 84
+- [VLC Player](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005816) 80
+- [MeTube](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005774) 77
+- [Topaz Explorer](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005860) 75
+- [Fruit Ninja](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005853) 71
+- [Cut The Rope HD](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005851) 68
+- [webOS SimpleChat](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005777) 60
+- [Plants vs Zombies](https://appcatalog.webosarchive.org/showMuseumDetails.php?app=1005844) 47
 
 Stay tuned for what apps come next in January!
 
